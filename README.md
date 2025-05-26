@@ -19,7 +19,7 @@
 
 - 📫 How to reach me **pablo.vicente@outlook.com.br**
 
-- ⚡ Fun fact **Oneye 😜**
+- ⚡ Fun fact: **I like [buses](https://onibusbrasil.com/pablovicente)**
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="20" height="20"/>
