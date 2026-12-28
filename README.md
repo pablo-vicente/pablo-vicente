@@ -43,9 +43,11 @@ Sou o Pablo, dev full stack movido a **C#**, **.NET** e uma boa ideia. Adoro peg
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36"/>&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="36" height="36"/>&nbsp;
 
-## 🚌 Fora do código
+## 🎒 Fora do código
 
-Sou fã de ônibus, daqueles de verdade! Dá uma passada no meu perfil no [Ônibus Brasil](https://onibusbrasil.com/pablovicente).
+- 🚌 **Ônibus:** sou fã daqueles de verdade! Dá uma passada no meu perfil no [Ônibus Brasil](https://onibusbrasil.com/pablovicente).
+- 📚 **Stephen King:** tenho um monte de livros dele na estante. Se a luz piscar, é só o próximo capítulo.
+- 🧩 **Quebra-cabeças:** gosto de montar peça por peça, até a imagem aparecer.
 
 ## 📬 Próxima parada: um papo
 
