@@ -13,18 +13,17 @@ Sou o Pablo, dev full stack movido a **C#**, **.NET** e uma boa ideia. Adoro peg
 **Back-end**
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="36" height="36"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" title=".NET" width="36" height="36"/>&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt=".NET 11 e ASP.NET Core (Minimal APIs)" title=".NET 11 e ASP.NET Core (Minimal APIs)" width="36" height="36"/>&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/entityframeworkcore/entityframeworkcore-original.svg" alt="EF Core" title="EF Core" width="36" height="36"/>&nbsp;
-
-`C#` `.NET 11` `ASP.NET Core (Minimal APIs)` `EF Core` `LiteBus (CQRS)` `FluentValidation` `Serilog`
+<img src="https://raw.githubusercontent.com/litenova/LiteBus/HEAD/assets/logo/icon-rounded-small.svg" alt="LiteBus (CQRS)" title="LiteBus (CQRS)" width="36" height="36"/>&nbsp;
+<img src="https://raw.githubusercontent.com/FluentValidation/FluentValidation/HEAD/logo/fluent-validation-icon.png" alt="FluentValidation" title="FluentValidation" width="36" height="36"/>&nbsp;
+<img src="https://raw.githubusercontent.com/serilog/serilog/HEAD/assets/icon.png" alt="Serilog" title="Serilog" width="36" height="36"/>&nbsp;
 
 **Dados**
 
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36"/>&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" title="SQL Server" width="36" height="36"/>&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neo4j-dark.svg"/><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/neo4j/neo4j-original.svg" alt="Neo4j" title="Neo4j" width="36" height="36"/></picture>&nbsp;
-
-`PostgreSQL` `SQL Server` `Neo4j`
 
 **Front-end**
 
@@ -33,8 +32,6 @@ Sou o Pablo, dev full stack movido a **C#**, **.NET** e uma boa ideia. Adoro peg
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="36" height="36"/>&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blazor/blazor-original.svg" alt="Blazor" title="Blazor" width="36" height="36"/>&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36"/>&nbsp;
-
-`React` `TypeScript` `Next.js` `Blazor` `Tailwind CSS`
 
 **Nuvem e ferramentas**
 
@@ -45,8 +42,6 @@ Sou o Pablo, dev full stack movido a **C#**, **.NET** e uma boa ideia. Adoro peg
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="36" height="36"/>&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36"/>&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="36" height="36"/>&nbsp;
-
-`Google Cloud` `Firebase` `Cloudflare` `Docker` `GitHub Actions` `Git` `VS Code`
 
 ## 🚌 Fora do código
 
