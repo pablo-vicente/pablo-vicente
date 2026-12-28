@@ -1,42 +1,22 @@
-<!--
-### Hi there 👋
+<p><img src="./assets/banner.svg" alt="Pablo Vicente, desenvolvedor Full Stack, em um ônibus que cruza a cidade" width="100%"/></p>
 
-- 🔭 I’m currently working on @Norus Tecnologia
-- 🌱 I’m currently learning JS, HTML, CSS, C#, SQL
-<!--
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👋 Opa, pode subir que tem lugar!
 
-<h1 align="center">Hi dear <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="30px">, I'm Pablo Vicente</h1>
-<h3 align="center">A Full Stack Developer (.NET C#)</h3>
+Sou o **Pablo**, dev full stack movido a **C#**, **.NET** e boas ideias. Trato software como um quebra-cabeça: junto as peças, do banco de dados à tela, até tudo se encaixar e decolar para a nuvem. 🚀
 
-- 🔭 I’m currently working on [Norus Tecnologia](https://www.norus.com.br)
+## 🗺️ Meu itinerário
 
-- 📫 How to reach me **pablo.vicente@outlook.com.br**
+<p><img src="./assets/linha.svg" alt="Linha Full Stack. Dados: PostgreSQL, SQL Server, Neo4j. Back-end: C#, .NET 11 com ASP.NET Core Minimal APIs, EF Core, LiteBus (CQRS), FluentValidation, Serilog. Front-end: React, TypeScript, Next.js, Blazor, Tailwind CSS. Nuvem: Google Cloud, Firebase, Cloudflare, Docker. Garagem: GitHub Actions, Git, VS Code." width="100%"/></p>
 
-- ⚡ Fun fact: **I like [buses](https://onibusbrasil.com/pablovicente)**
+## 🎒 Fora do código
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-plain-wordmark.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original-wordmark.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original-wordmark.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain-wordmark.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="20" height="20"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jetbrains/jetbrains-original.svg" width="20" height="20"/>
+<a href="https://onibusbrasil.com/pablovicente"><img src="./assets/onibus.svg" alt="Ônibus: veja meu perfil no Ônibus Brasil" width="49%"/></a>
+<img src="./assets/aviacao.svg" alt="Aviação: sempre de olho no céu" width="49%"/>
+<img src="./assets/livros.svg" alt="Stephen King: um monte de livros na estante" width="49%"/>
+<img src="./assets/quebra-cabeca.svg" alt="Quebra-cabeças: peça por peça" width="49%"/>
 </p>
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=pablo-vicente&show_icons=true"/> 
-</div>
+
+## 📬 Próxima parada: um papo
+
+Tem uma ideia ou quer trocar figurinha? Dá o sinal: **[pablo.vicente@outlook.com.br](mailto:pablo.vicente@outlook.com.br)**
