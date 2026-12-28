@@ -46,6 +46,7 @@ Sou o Pablo, dev full stack movido a **C#**, **.NET** e uma boa ideia. Adoro peg
 ## 🎒 Fora do código
 
 - 🚌 **Ônibus:** sou fã daqueles de verdade! Dá uma passada no meu perfil no [Ônibus Brasil](https://onibusbrasil.com/pablovicente).
+- ✈️ **Aviação:** quando não estou de olho na rua, estou de olho no céu.
 - 📚 **Stephen King:** tenho um monte de livros dele na estante. Se a luz piscar, é só o próximo capítulo.
 - 🧩 **Quebra-cabeças:** gosto de montar peça por peça, até a imagem aparecer.
 
